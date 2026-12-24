@@ -118,6 +118,7 @@ The command writes `metrics.json`, `metrics.csv`, and `split_manifest.csv`. Metr
 ## Research materials
 
 - [My capstone presentation](research/capstone-presentation.pptx)
+- [Can Volunteer Comments Help Flag Difficult Pickups?](research/capstone-analysis.pdf)
 - [My capstone final report](research/capstone-final-paper.pdf)
 - [Underlying WWW 2024 paper](research/shi-et-al-www2024.pdf)
 - [Publication DOI](https://doi.org/10.1145/3589334.3648155)
