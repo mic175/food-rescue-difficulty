@@ -10,6 +10,14 @@ This repository documents my capstone work in the Food Rescue AI Lab, supervised
 
 **Project status:** historical research code with a working offline demo. Re-running the original experiments requires authorized access to the lab's PostgreSQL data and further review of the archived scripts. The included demo uses entirely synthetic data.
 
+## Research Report
+
+[Can Volunteer Comments Help Flag Difficult Pickups?](research/capstone-analysis.pdf)
+
+A three-page retrospective analysis of my capstone research,
+examining model evaluation, pseudo-labeling, experimental
+limitations, and practical decision-making in food rescue.
+
 ## My contribution
 
 As described in my capstone report, my work focused on:
@@ -118,8 +126,6 @@ The command writes `metrics.json`, `metrics.csv`, and `split_manifest.csv`. Metr
 ## Research materials
 
 - [My capstone presentation](research/capstone-presentation.pptx)
-- [Can Volunteer Comments Help Flag Difficult Pickups?](research/capstone-analysis.pdf)
-- [My capstone final report](research/capstone-final-paper.pdf)
 - [Underlying WWW 2024 paper](research/shi-et-al-www2024.pdf)
 - [Publication DOI](https://doi.org/10.1145/3589334.3648155)
 
